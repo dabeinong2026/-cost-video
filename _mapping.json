@@ -1,0 +1,110 @@
+[
+  {
+    "no": 1,
+    "file": "01.mp4",
+    "title": "母猪配种",
+    "size_mb": 34.0
+  },
+  {
+    "no": 2,
+    "file": "02.mp4",
+    "title": "母猪孕检",
+    "size_mb": 24.0
+  },
+  {
+    "no": 3,
+    "file": "03.mp4",
+    "title": "母猪分娩",
+    "size_mb": 50.9
+  },
+  {
+    "no": 4,
+    "file": "04.mp4",
+    "title": "母猪断奶",
+    "size_mb": 23.0
+  },
+  {
+    "no": 5,
+    "file": "05.mp4",
+    "title": "后备配种",
+    "size_mb": 34.7
+  },
+  {
+    "no": 6,
+    "file": "06.mp4",
+    "title": "种猪死亡",
+    "size_mb": 38.0
+  },
+  {
+    "no": 7,
+    "file": "07.mp4",
+    "title": "种猪淘汰",
+    "size_mb": 42.5
+  },
+  {
+    "no": 8,
+    "file": "08.mp4",
+    "title": "公猪采精",
+    "size_mb": 50.3
+  },
+  {
+    "no": 9,
+    "file": "09.mp4",
+    "title": "猪只死亡",
+    "size_mb": 38.9
+  },
+  {
+    "no": 10,
+    "file": "10.mp4",
+    "title": "猪只销售",
+    "size_mb": 30.0
+  },
+  {
+    "no": 11,
+    "file": "11.mp4",
+    "title": "生长猪转舍",
+    "size_mb": 34.7
+  },
+  {
+    "no": 12,
+    "file": "12.mp4",
+    "title": "物资采购",
+    "size_mb": 19.9
+  },
+  {
+    "no": 13,
+    "file": "13.mp4",
+    "title": "猪只采购入场",
+    "size_mb": 32.5
+  },
+  {
+    "no": 14,
+    "file": "14.mp4",
+    "title": "物资领用",
+    "size_mb": 29.1
+  },
+  {
+    "no": 15,
+    "file": "15.mp4",
+    "title": "苗源场设置",
+    "size_mb": 17.5
+  },
+  {
+    "no": 16,
+    "file": "16.mp4",
+    "title": "商品代号设置",
+    "size_mb": 18.0
+  },
+  {
+    "no": 17,
+    "file": "17.mp4",
+    "title": "员工入职建档",
+    "size_mb": 21.3
+  },
+  {
+    "no": 18,
+    "file": "18.mp4",
+    "title": "成本业务操作",
+    "size_mb": 61.3
+  }
+]
